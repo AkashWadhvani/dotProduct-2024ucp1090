@@ -13,6 +13,8 @@ def dot_product(v1, v2):
         result += v1[i] * v2[i]
     return result
 
+
+#ishaan's contri
 # Input vectors manually
 v1 = list(map(int, input("Enter elements of first vector (space-separated): ").split()))
 v2 = list(map(int, input("Enter elements of second vector (space-separated): ").split()))
